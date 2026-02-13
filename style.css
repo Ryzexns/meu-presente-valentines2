@@ -1,0 +1,85 @@
+/* fundo e tipografia */
+body {
+  font-family: "Arial", sans-serif;
+  background: #ffeef8;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+}
+
+.title-container {
+  margin-top: 20px;
+  font-size: 1.2em;
+  color: #b30059;
+}
+
+/* slideshow */
+.slideshow-container {
+  max-width: 800px;
+  height: 500px;
+  margin: 30px auto;
+  position: relative;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  background: #fff;
+}
+
+/* esconder slides por padrão */
+.mySlides {
+  display: none;
+}
+
+/* imagem dos slides */
+.slide-img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* texto sobre a foto */
+.text {
+  position: absolute;
+  bottom: 10px;
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  font-size: 22px;
+  background: rgba(0, 0, 0, 0.42);
+  padding: 8px;
+  border-radius: 0 0 10px 10px;
+}
+
+/* número do slide */
+.numbertext {
+  position: absolute;
+  top: 0;
+  padding: 8px 12px;
+  color: #fff;
+  font-size: 18px;
+}
+
+/* bolinhas de navegação */
+.dot {
+  height: 14px;
+  width: 14px;
+  margin: 0 5px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #b30059;
+}
+
+/* animação de fade */
+.fade {
+  animation: fadeEffect 1s ease-in-out;
+}
+
+@keyframes fadeEffect {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
